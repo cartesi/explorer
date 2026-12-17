@@ -46,6 +46,9 @@ yarn-error.log*
 
 # pnpm
 .pnpm-store/
+# agent skills pnpm links from node_modules (permissions and skills.dirs in pnpm-workspace.yaml)
+/.claude/skills/
+/.agents/skills/
 
 # typescript
 tsconfig.tsbuildinfo

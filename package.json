@@ -114,5 +114,5 @@
     "engines": {
         "node": "26.x"
     },
-    "packageManager": "pnpm@11.28.6"
+    "packageManager": "pnpm@12.29.0"
 }

@@ -13,13 +13,13 @@ This web application shows several informations about Cartesi Proof of Stake:
 This project pins its toolchain, and CI uses the same versions:
 
 - **Node.js 26.15.0** (Active LTS)
-- **pnpm 11.28.6**, declared in `packageManager`
+- **pnpm 12.29.0**, declared in `packageManager`
 
 Corepack is not distributed with Node.js 25 or newer, so install pnpm directly:
 
 ```
-$ npm install -g pnpm@11.28.6
-$ pnpm --version   # 11.28.6
+$ npm install -g pnpm@12.29.0
+$ pnpm --version   # 12.29.0
 ```
 
 ## Package management
@@ -32,9 +32,10 @@ $ pnpm install --frozen-lockfile
 
 The following supply-chain protections are enabled:
 
-- `allowBuilds` — dependency install scripts are **denied unless explicitly
-  listed**. When a new dependency needs to run a build script, pnpm reports it
-  and the package has to be added here deliberately.
+- `permissions` — dependency install scripts are **denied unless the package is
+  listed with `build: true`**. When a new dependency needs to run a build
+  script, pnpm reports it and the package has to be added here deliberately;
+  `pnpm approve-builds` records its decisions here too.
 - `strictDepBuilds: true` — the install fails rather than silently skipping a
   dependency whose build script has not been reviewed.
 - `blockExoticSubdeps: true` — transitive dependencies may not be pulled from
@@ -46,6 +47,17 @@ The following supply-chain protections are enabled:
 
 `overrides` is used to pin transitive dependencies away from vulnerable or
 non-registry sources.
+
+pnpm 12 rejects a setting in `pnpm-workspace.yaml` that it does not recognize,
+so a misspelled policy key fails the install instead of being dropped in
+silence.
+
+pnpm links the agent skills of approved dependencies into `.claude/skills`
+(Claude Code) and `.agents/skills` (Codex), as set by `skills.dirs`. Only the
+skills listed under `permissions.<pkg>.skills` are linked; none are approved
+today, and the skill `@apollo/client` ships is denied (`skills: false`). The
+links point into `node_modules`, so every `pnpm install` recreates them and both
+directories are git-ignored.
 
 ## Wallet connection and contracts
 

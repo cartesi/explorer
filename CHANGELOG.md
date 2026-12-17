@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Upgrade pnpm to 12.29.0.
+- Move pnpm build-script approvals from `allowBuilds` to `permissions`.
+- Set up pnpm agent skill linking for Claude Code and Codex, with Apollo Client's skill denied.
+
 ## [3.13.4] - 2026-12-17
 
 - Restrict framing of every route to the explorer and the Safe app (`frame-ancestors` CSP).
