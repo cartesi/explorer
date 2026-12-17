@@ -39,7 +39,7 @@ importers:
         version: 0.18.0(bufferutil@4.0.9)(utf-8-validate@5.0.10)
       '@next/third-parties':
         specifier: ^16.4.2
-        version: 16.4.2(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 16.4.2(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@rainbow-me/rainbowkit':
         specifier: ^2.2.11
         version: 2.2.11(@tanstack/react-query@5.104.5(@types/react@19.3.0)(react@19.3.1))(@types/react@19.3.0)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(viem@2.57.7(bufferutil@4.0.9)(typescript@6.0.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.104.5)(@tanstack/react-query@5.104.5(@types/react@19.3.0)(react@19.3.1))(@types/react@19.3.0)(bufferutil@4.0.9)(debug@4.4.3(supports-color@4.4.0))(encoding@0.1.13)(immer@11.1.18)(react@19.3.1)(supports-color@4.4.0)(typescript@6.0.3)(utf-8-validate@5.0.10)(viem@2.57.7(bufferutil@4.0.9)(typescript@6.0.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76))
@@ -51,7 +51,7 @@ importers:
         version: 5.104.5(@types/react@19.3.0)(react@19.3.1)
       '@vercel/speed-insights':
         specifier: ^2.0.0
-        version: 2.0.0(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 2.0.0(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       chart.js:
         specifier: ^4.5.1
         version: 4.5.1
@@ -81,7 +81,7 @@ importers:
         version: 4.18.1
       next:
         specifier: ^16.5.2
-        version: 16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -157,7 +157,7 @@ importers:
         version: 10.6.3(@types/react@19.3.0)(react@19.3.1)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))
       '@storybook/nextjs-vite':
         specifier: ^10.6.3
-        version: 10.6.3(@babel/core@8.0.7)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(babel-plugin-macros@3.1.0)(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
+        version: 10.6.3(@babel/core@8.0.7)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(babel-plugin-macros@3.1.0)(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
       '@storybook/react':
         specifier: ^10.6.3
         version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)
@@ -183,8 +183,8 @@ importers:
         specifier: ^4.17.26
         version: 4.17.26
       '@types/node':
-        specifier: ^24.19.2
-        version: 24.19.2
+        specifier: ^26.6.12
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.0
         version: 19.3.0
@@ -241,7 +241,7 @@ importers:
         version: 3.0.0
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
+        version: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
       jest-canvas-mock:
         specifier: ^2.5.8
         version: 2.5.8
@@ -250,7 +250,7 @@ importers:
         version: 30.5.2(bufferutil@4.0.9)(supports-color@4.4.0)(utf-8-validate@5.0.10)
       jest-mock-extended:
         specifier: 4.0.2
-        version: 4.0.2(@jest/globals@30.5.2(supports-color@4.4.0))(jest@30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0))(typescript@6.0.3)
+        version: 4.0.2(@jest/globals@30.5.2(supports-color@4.4.0))(jest@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0))(typescript@6.0.3)
       npm-run-all2:
         specifier: ^9.0.3
         version: 9.0.3
@@ -265,7 +265,7 @@ importers:
         version: 6.0.3
       vite:
         specifier: ^8.3.4
-        version: 8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
+        version: 8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
 
 packages:
 
@@ -3971,6 +3971,9 @@ packages:
 
   '@types/node@24.19.2':
     resolution: {integrity: sha512-93d49wCWJkCyN87MxLpNN6KXPCwFw7bVUg79mGUV1OS40JGWwVCr8n61DXCSqz7CV6/VfPkb7xec7uP2M+QHWQ==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/parse-json@4.0.0':
     resolution: {integrity: sha512-//oorEZjL6sbPcKUaCdIGlIUeH26mgzimjBB77G6XRgnDl/L5wOnpyBGRe/Mmf5CVW3PwEBE1NjiMZ/ssFh4wA==}
@@ -11029,6 +11032,9 @@ packages:
   undici-types@7.30.0:
     resolution: {integrity: sha512-7QjA5O+GhM27do7Id6hQZpnYEd7WzHbs7/XIS9A1k+Gat/ZVF7Jmpzt68zL/205f65FYwDNLSjQemHPS8ReM/A==}
 
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
+
   undici@5.28.5:
     resolution: {integrity: sha512-zICwjrDrcrUE0pyyJc1I2QzBkLM8FINsgOrt6WjA+BgajVq9Nxu2PbFFXUrAggLfDXlZGZBVZYw7WNV5KiBiBA==}
     engines: {node: '>=14.0'}
@@ -13848,7 +13854,7 @@ snapshots:
   '@jest/console@30.5.2':
     dependencies:
       '@jest/types': 30.5.1
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       chalk: 4.1.2
       jest-message-util: 30.5.1
       jest-util: 30.5.1
@@ -13862,7 +13868,7 @@ snapshots:
       '@jest/test-result': 30.5.2
       '@jest/transform': 30.5.2(supports-color@4.4.0)
       '@jest/types': 30.5.1
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       ci-info: 4.4.0
@@ -13870,7 +13876,7 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       graceful-fs: 4.2.11
       jest-changed-files: 30.5.1
-      jest-config: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
+      jest-config: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
       jest-haste-map: 30.5.1
       jest-message-util: 30.5.1
       jest-regex-util: 30.5.0
@@ -13900,7 +13906,7 @@ snapshots:
       '@jest/fake-timers': 30.5.2
       '@jest/types': 30.5.1
       '@types/jsdom': 21.1.7
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       jest-mock: 30.5.2
       jest-util: 30.5.1
       jsdom: 26.1.0(bufferutil@4.0.9)(supports-color@4.4.0)(utf-8-validate@5.0.10)
@@ -13951,7 +13957,7 @@ snapshots:
 
   '@jest/pattern@30.0.1':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       jest-regex-util: 30.0.1
 
   '@jest/pattern@30.5.0':
@@ -13967,7 +13973,7 @@ snapshots:
       '@jest/transform': 30.5.2(supports-color@4.4.0)
       '@jest/types': 30.5.1
       '@jridgewell/trace-mapping': 0.3.31
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       chalk: 4.1.2
       collect-v8-coverage: 1.0.3
       exit-x: 0.2.2
@@ -14048,7 +14054,7 @@ snapshots:
       '@jest/schemas': 30.0.5
       '@types/istanbul-lib-coverage': 2.0.6
       '@types/istanbul-reports': 3.0.4
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       '@types/yargs': 17.0.35
       chalk: 4.1.2
 
@@ -14062,11 +14068,11 @@ snapshots:
       '@types/yargs': 17.0.35
       chalk: 4.1.2
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
     dependencies:
       glob: 13.0.6
       react-docgen-typescript: 2.4.0(typescript@6.0.3)
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
+      vite: 8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
     optionalDependencies:
       typescript: 6.0.3
 
@@ -14483,9 +14489,9 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.5.2':
     optional: true
 
-  '@next/third-parties@16.4.2(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@next/third-parties@16.4.2(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
-      next: 16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       third-party-capital: 1.0.20
 
@@ -15907,11 +15913,11 @@ snapshots:
       '@types/react': 19.3.0
       react: 19.3.1
 
-  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
+  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
     dependencies:
       storybook: 10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10)
       ts-dedent: 2.2.0
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
+      vite: 8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
 
   '@storybook/global@5.0.0': {}
 
@@ -15919,18 +15925,18 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@storybook/nextjs-vite@10.6.3(@babel/core@8.0.7)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(babel-plugin-macros@3.1.0)(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
+  '@storybook/nextjs-vite@10.6.3(@babel/core@8.0.7)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(babel-plugin-macros@3.1.0)(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
     dependencies:
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
       '@storybook/react': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)
-      '@storybook/react-vite': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
-      next: 16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@storybook/react-vite': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
+      next: 16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       storybook: 10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10)
       styled-jsx: 5.1.6(@babel/core@8.0.7)(babel-plugin-macros@3.1.0)(react@19.3.1)
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
-      vite-plugin-storybook-nextjs: 10.6.3(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
+      vite: 8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
+      vite-plugin-storybook-nextjs: 10.6.3(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
     optionalDependencies:
       '@types/react': 19.3.0
       '@types/react-dom': 19.3.0(@types/react@19.3.0)
@@ -15950,11 +15956,11 @@ snapshots:
       '@types/react': 19.3.0
       '@types/react-dom': 19.3.0(@types/react@19.3.0)
 
-  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
+  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
       '@rollup/pluginutils': 5.3.0(rollup@4.52.4)
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
       '@storybook/react': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)
       empathic: 2.0.1
       magic-string: 1.4.1
@@ -15964,7 +15970,7 @@ snapshots:
       resolve: 1.22.10
       storybook: 10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10)
       tsconfig-paths: 4.2.0
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
+      vite: 8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
     optionalDependencies:
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -16257,7 +16263,7 @@ snapshots:
 
   '@types/jsdom@21.1.7':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       '@types/tough-cookie': 4.0.5
       parse5: 7.3.0
 
@@ -16277,13 +16283,13 @@ snapshots:
 
   '@types/mkdirp@0.5.2':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
 
   '@types/ms@2.1.0': {}
 
   '@types/node-fetch@2.6.12':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       form-data: 4.0.6
 
   '@types/node@12.20.55': {}
@@ -16291,6 +16297,10 @@ snapshots:
   '@types/node@24.19.2':
     dependencies:
       undici-types: 7.24.6
+
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
 
   '@types/parse-json@4.0.0': {}
 
@@ -16310,7 +16320,7 @@ snapshots:
 
   '@types/resolve@0.0.8':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
 
   '@types/resolve@1.20.6': {}
 
@@ -16343,7 +16353,7 @@ snapshots:
 
   '@types/ws@8.18.1':
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -16591,9 +16601,9 @@ snapshots:
     dependencies:
       '@vanilla-extract/css': 1.20.1(babel-plugin-macros@3.1.0)
 
-  '@vercel/speed-insights@2.0.0(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@vercel/speed-insights@2.0.0(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     optionalDependencies:
-      next: 16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
   '@visulima/boxen@2.0.10': {}
@@ -22152,7 +22162,7 @@ snapshots:
       '@jest/expect': 30.5.2(supports-color@4.4.0)
       '@jest/test-result': 30.5.2
       '@jest/types': 30.5.1
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       chalk: 4.1.2
       co: 4.6.0
       dedent: 1.7.2(babel-plugin-macros@3.1.0)
@@ -22172,7 +22182,7 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  jest-cli@30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0):
+  jest-cli@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0):
     dependencies:
       '@jest/core': 30.5.2(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
       '@jest/test-result': 30.5.2
@@ -22180,7 +22190,7 @@ snapshots:
       chalk: 4.1.2
       exit-x: 0.2.2
       import-local: 3.2.0
-      jest-config: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
+      jest-config: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
       jest-util: 30.5.1
       jest-validate: 30.5.1
       yargs: 17.7.2
@@ -22191,7 +22201,7 @@ snapshots:
       - supports-color
       - ts-node
 
-  jest-config@30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0):
+  jest-config@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0):
     dependencies:
       '@babel/core': 7.28.4(supports-color@4.4.0)
       '@jest/get-type': 30.5.0
@@ -22217,7 +22227,7 @@ snapshots:
       slash: 3.0.0
       strip-json-comments: 3.1.1
     optionalDependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       esbuild-register: 3.6.0(esbuild@0.25.12)(supports-color@4.4.0)
     transitivePeerDependencies:
       - babel-plugin-macros
@@ -22266,7 +22276,7 @@ snapshots:
       '@jest/environment': 30.5.2
       '@jest/fake-timers': 30.5.2
       '@jest/types': 30.5.1
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       jest-mock: 30.5.2
       jest-util: 30.5.1
       jest-validate: 30.5.1
@@ -22275,7 +22285,7 @@ snapshots:
     dependencies:
       '@jest/types': 30.5.1
       '@parcel/watcher': 2.6.0
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       anymatch: 3.1.3
       fb-watchman: 2.0.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -22329,18 +22339,18 @@ snapshots:
       slash: 3.0.0
       stack-utils: 2.0.6
 
-  jest-mock-extended@4.0.2(@jest/globals@30.5.2(supports-color@4.4.0))(jest@30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0))(typescript@6.0.3):
+  jest-mock-extended@4.0.2(@jest/globals@30.5.2(supports-color@4.4.0))(jest@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0))(typescript@6.0.3):
     dependencies:
       '@jest/globals': 30.5.2(supports-color@4.4.0)
       fast-deep-equal: 3.1.3
-      jest: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
+      jest: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
       ts-essentials: 10.1.1(typescript@6.0.3)
       typescript: 6.0.3
 
   jest-mock@30.2.0:
     dependencies:
       '@jest/types': 30.2.0
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       jest-util: 30.2.0
 
   jest-mock@30.5.2:
@@ -22379,7 +22389,7 @@ snapshots:
       '@jest/test-result': 30.5.2
       '@jest/transform': 30.5.2(supports-color@4.4.0)
       '@jest/types': 30.5.1
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       chalk: 4.1.2
       emittery: 0.13.1
       exit-x: 0.2.2
@@ -22407,7 +22417,7 @@ snapshots:
       '@jest/test-result': 30.5.2
       '@jest/transform': 30.5.2(supports-color@4.4.0)
       '@jest/types': 30.5.1
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       chalk: 4.1.2
       cjs-module-lexer: 2.2.0
       collect-v8-coverage: 1.0.3
@@ -22455,7 +22465,7 @@ snapshots:
   jest-util@30.2.0:
     dependencies:
       '@jest/types': 30.2.0
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       chalk: 4.1.2
       ci-info: 4.3.0
       graceful-fs: 4.2.11
@@ -22483,7 +22493,7 @@ snapshots:
     dependencies:
       '@jest/test-result': 30.5.2
       '@jest/types': 30.5.1
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       emittery: 0.13.1
@@ -22492,18 +22502,18 @@ snapshots:
 
   jest-worker@30.5.1:
     dependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       '@ungap/structured-clone': 1.3.0
       jest-util: 30.5.1
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jest@30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0):
+  jest@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0):
     dependencies:
       '@jest/core': 30.5.2(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
       '@jest/types': 30.5.1
       import-local: 3.2.0
-      jest-cli: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
+      jest-cli: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.25.12)(supports-color@4.4.0))(supports-color@4.4.0)
     transitivePeerDependencies:
       - '@types/node'
       - babel-plugin-macros
@@ -23376,7 +23386,7 @@ snapshots:
 
   next-tick@1.1.0: {}
 
-  next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.5.2
       '@next/safe-image-optimization': 0.0.5
@@ -23396,7 +23406,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.5.2
       '@next/swc-win32-arm64-msvc': 16.5.2
       '@next/swc-win32-x64-msvc': 16.5.2
-      sharp: 0.35.6(@types/node@24.19.2)
+      sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@babel/core'
       - '@next/safe-image-optimization-wasm32'
@@ -24905,7 +24915,7 @@ snapshots:
     dependencies:
       buffer: 6.0.3
 
-  sharp@0.35.6(@types/node@24.19.2):
+  sharp@0.35.6(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -24936,7 +24946,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
     optional: true
 
   shebang-command@1.2.0:
@@ -25775,6 +25785,8 @@ snapshots:
 
   undici-types@7.30.0: {}
 
+  undici-types@8.9.0: {}
+
   undici@5.28.5:
     dependencies:
       '@fastify/busboy': 2.1.1
@@ -26065,37 +26077,37 @@ snapshots:
       - utf-8-validate
       - zod
 
-  vite-plugin-storybook-nextjs@10.6.3(next@16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)):
+  vite-plugin-storybook-nextjs@10.6.3(next@16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rollup@4.52.4)(storybook@10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10))(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)):
     dependencies:
       '@next/env': 16.4.2
       '@rollup/pluginutils': 5.3.0(rollup@4.52.4)
       magic-string: 0.30.19
       module-alias: 2.2.3
-      next: 16.5.2(@babel/core@8.0.7)(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next: 16.5.2(@babel/core@8.0.7)(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       pathe: 2.0.3
       probe-image-size: 7.4.0(supports-color@4.4.0)
       semver: 7.8.5
       storybook: 10.6.3(@types/react@19.3.0)(bufferutil@4.0.9)(prettier@3.9.10)(react@19.3.1)(utf-8-validate@5.0.10)
       ts-dedent: 2.2.0
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
-      vite-tsconfig-paths: 5.1.4(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
+      vite: 8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
+      vite-tsconfig-paths: 5.1.4(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0))
     transitivePeerDependencies:
       - rollup
       - supports-color
       - typescript
 
-  vite-tsconfig-paths@5.1.4(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)):
+  vite-tsconfig-paths@5.1.4(supports-color@4.4.0)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)):
     dependencies:
       debug: 4.4.3(supports-color@4.4.0)
       globrex: 0.1.2
       tsconfck: 3.1.6(typescript@6.0.3)
     optionalDependencies:
-      vite: 8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
+      vite: 8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  vite@8.3.4(@types/node@24.19.2)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0):
+  vite@8.3.4(@types/node@26.6.12)(esbuild@0.25.12)(terser@5.46.1)(tsx@4.21.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -26103,7 +26115,7 @@ snapshots:
       rolldown: 1.2.14
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.19.2
+      '@types/node': 26.6.12
       esbuild: 0.25.12
       fsevents: 2.3.3
       terser: 5.46.1
