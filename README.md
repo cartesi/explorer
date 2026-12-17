@@ -12,19 +12,15 @@ This web application shows several informations about Cartesi Proof of Stake:
 
 This project pins its toolchain, and CI uses the same versions:
 
-- **Node.js 24.21.0** (Active LTS)
-- **pnpm 11.27.1**, declared in `packageManager`
+- **Node.js 26.15.0** (Active LTS)
+- **pnpm 11.28.6**, declared in `packageManager`
 
-pnpm is activated through Corepack, which ships with Node.js 24:
+Corepack is not distributed with Node.js 25 or newer, so install pnpm directly:
 
 ```
-$ corepack enable
-$ pnpm --version   # 11.27.1
+$ npm install -g pnpm@11.28.6
+$ pnpm --version   # 11.28.6
 ```
-
-> Corepack is still flagged Experimental in Node.js 24 and is **not** distributed
-> with Node.js 25 or newer. When this project moves past Node.js 24, install pnpm
-> directly instead (e.g. `npm install -g pnpm@11.27.1`).
 
 ## Package management
 
