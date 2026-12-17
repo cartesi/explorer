@@ -36,11 +36,13 @@ describe('Staking Withdraw Modal', () => {
     const renderComponent = () =>
         render(<EStakingWithdrawModal {...defaultProps} />);
 
-    it('Should display withdraw label', () => {
+    it('Should display withdraw label', async () => {
         renderComponent();
 
         expect(
-            screen.getByText('Withdraw from the pool balance to your wallet'),
+            await screen.findByText(
+                'Withdraw from the pool balance to your wallet',
+            ),
         ).toBeInTheDocument();
     });
 
@@ -52,22 +54,22 @@ describe('Staking Withdraw Modal', () => {
         ).toThrow('Unable to find an element');
     });
 
-    it('Should invoke onClose callback', () => {
+    it('Should invoke onClose callback', async () => {
         const mockOnClick = jest.fn();
-        const { getByText } = render(
+        const { findByText } = render(
             <EStakingWithdrawModal {...defaultProps} onClose={mockOnClick()} />,
         );
 
-        const button = getByText('Cancel').closest('button');
+        const button = (await findByText('Cancel')).closest('button');
 
         fireEvent.click(button);
 
         expect(mockOnClick).toHaveBeenCalledTimes(1);
     });
 
-    it('Should invoke onSave callback', () => {
+    it('Should invoke onSave callback', async () => {
         let isSavedTriggered = false;
-        const { getByRole } = render(
+        const { findByRole } = render(
             <EStakingWithdrawModal
                 {...defaultProps}
                 onSave={() => {
@@ -76,7 +78,7 @@ describe('Staking Withdraw Modal', () => {
             />,
         );
 
-        const button = getByRole('withdraw-button');
+        const button = await findByRole('withdraw-button');
 
         fireEvent.click(button);
 

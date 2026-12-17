@@ -123,6 +123,7 @@ describe('poolFactory service', () => {
         await act(async () => {
             await result.current.createFlatRateCommission(1000);
         });
+        await waitFor(() => expect(result.current.loading).toBe(false));
 
         expect(mockedSet).toHaveBeenCalled();
         expect(mockedCreateFlatRateCommission).toHaveBeenCalledWith([1000n], {
@@ -130,14 +131,15 @@ describe('poolFactory service', () => {
         });
     });
 
-    it('should resolve the created pool address from the transaction receipt', () => {
+    it('should resolve the created pool address from the transaction receipt', async () => {
         mockedUseTransaction.mockReturnValue({
             set: jest.fn(),
         } as unknown as Transaction<any>);
         const pool = '0xe656584736b1efc14b4b6c785aa9c23bac8f41aa';
         const fee = '0x51937974a767da96dc1c3f9a7b07742e256f0ffe';
 
-        renderHook(() => useStakingPoolFactory());
+        const { result } = renderHook(() => useStakingPoolFactory());
+        await waitFor(() => expect(result.current.loading).toBe(false));
         const [resultResolver] = mockedUseTransaction.mock.calls[0];
 
         expect(resultResolver(buildPoolCreatedReceipt(pool, fee))).toBe(

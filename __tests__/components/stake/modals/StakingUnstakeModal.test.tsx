@@ -38,10 +38,12 @@ describe('Staking Unstake Modal', () => {
     const renderComponent = () =>
         render(<EStakingUnstakeModal {...defaultProps} />);
 
-    it('Should display unstake label', () => {
+    it('Should display unstake label', async () => {
         renderComponent();
 
-        expect(screen.getByText('Unstake to withdraw')).toBeInTheDocument();
+        expect(
+            await screen.findByText('Unstake to withdraw'),
+        ).toBeInTheDocument();
     });
 
     it('Should not display modal when closed', () => {
@@ -52,26 +54,26 @@ describe('Staking Unstake Modal', () => {
         );
     });
 
-    it('Should invoke onClose callback', () => {
+    it('Should invoke onClose callback', async () => {
         const mockOnClick = jest.fn();
-        const { getByText } = render(
+        const { findByText } = render(
             <EStakingUnstakeModal {...defaultProps} onClose={mockOnClick()} />,
         );
 
-        const button = getByText('Cancel').closest('button');
+        const button = (await findByText('Cancel')).closest('button');
 
         fireEvent.click(button);
 
         expect(mockOnClick).toHaveBeenCalledTimes(1);
     });
 
-    it('Should invoke onSave callback for full amount', () => {
+    it('Should invoke onSave callback for full amount', async () => {
         const onSave = jest.fn();
-        const { getByRole } = render(
+        const { findByRole } = render(
             <EStakingUnstakeModal {...defaultProps} onSave={onSave} />,
         );
 
-        const button = getByRole('unstake-button');
+        const button = await findByRole('unstake-button');
 
         fireEvent.click(button);
 
