@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.13.4] - 2026-12-17
+
+- Restrict framing of every route to the explorer and the Safe app (`frame-ancestors` CSP).
+- Upgrade Next.js to 16.5.2 for its security fixes.
+- Upgrade Node.js to 26.15.0 (LTS) and `@types/node` to 26.
+- Install pnpm directly, as Node.js 26 no longer includes Corepack.
+
 ## [3.13.3] - 2026-11-06
 
 - Reorganize the footer into three columns of three links (Resources & Security, Support Center, General) with Contracts last and point What's New to blog.cartesi.io.
@@ -517,7 +524,8 @@ Staking Pools
 
 - First release
 
-[unreleased]: https://github.com/cartesi/explorer/compare/v3.13.3...HEAD
+[unreleased]: https://github.com/cartesi/explorer/compare/v3.13.4...HEAD
+[3.13.4]: https://github.com/cartesi/explorer/compare/v3.13.3...v3.13.4
 [3.13.3]: https://github.com/cartesi/explorer/compare/v3.13.2...v3.13.3
 [3.13.2]: https://github.com/cartesi/explorer/compare/v3.13.1...v3.13.2
 [3.13.1]: https://github.com/cartesi/explorer/compare/v3.13.0...v3.13.1
