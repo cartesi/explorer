@@ -11,7 +11,6 @@
 
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { act } from 'react';
 import PoolsOverview from '../../../../src/components/stake/components/PoolsOverview';
 import { withChakraTheme } from '../../../test-utilities';
 
@@ -39,9 +38,7 @@ describe('PoolsOverview Section', () => {
         const text = 'Total number of pools';
 
         const icon = screen.getByTestId('pools-overview-total-tooltip');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();
@@ -52,9 +49,7 @@ describe('PoolsOverview Section', () => {
         const text = 'Number of pools user staked';
 
         const icon = screen.getByTestId('pools-overview-balances-tooltip');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();
@@ -65,9 +60,7 @@ describe('PoolsOverview Section', () => {
         const text = 'Total user stake in pools';
 
         const icon = screen.getByTestId('pools-overview-stake-tooltip');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();

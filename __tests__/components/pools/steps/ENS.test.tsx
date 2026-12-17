@@ -1,11 +1,5 @@
 /* eslint-disable @typescript-eslint/ban-ts-comment */
-import {
-    act,
-    findByText,
-    fireEvent,
-    render,
-    screen,
-} from '@testing-library/react';
+import { findByText, fireEvent, render, screen } from '@testing-library/react';
 
 import { useBreakpointValue } from '@chakra-ui/react';
 import { useAtom } from 'jotai';
@@ -201,10 +195,8 @@ describe('Pool ENS step', () => {
                 screen.queryByText('Your wallet is disconnected'),
             ).not.toBeInTheDocument();
 
-            act(() => {
-                fireEvent.change(screen.getByLabelText('Pool ENS name'), {
-                    target: { value: 'my.poolname.eth' },
-                });
+            fireEvent.change(screen.getByLabelText('Pool ENS name'), {
+                target: { value: 'my.poolname.eth' },
             });
 
             expect(
@@ -277,10 +269,8 @@ describe('Pool ENS step', () => {
                     <Component inFocus stepNumber={1} />,
                 );
 
-                act(() => {
-                    fireEvent.change(screen.getByLabelText('Pool ENS name'), {
-                        target: { value: 'my.poolname.eth' },
-                    });
+                fireEvent.change(screen.getByLabelText('Pool ENS name'), {
+                    target: { value: 'my.poolname.eth' },
                 });
 
                 fireEvent.click(screen.getByText('COMPLETE'));
@@ -306,10 +296,8 @@ describe('Pool ENS step', () => {
                     <Component inFocus stepNumber={1} />,
                 );
 
-                act(() => {
-                    fireEvent.change(screen.getByLabelText('Pool ENS name'), {
-                        target: { value: 'my.poolname.eth' },
-                    });
+                fireEvent.change(screen.getByLabelText('Pool ENS name'), {
+                    target: { value: 'my.poolname.eth' },
                 });
 
                 fireEvent.click(screen.getByText('COMPLETE'));
@@ -344,10 +332,8 @@ describe('Pool ENS step', () => {
                     <Component inFocus stepNumber={1} />,
                 );
 
-                act(() => {
-                    fireEvent.change(screen.getByLabelText('Pool ENS name'), {
-                        target: { value: 'my.poolname.eth' },
-                    });
+                fireEvent.change(screen.getByLabelText('Pool ENS name'), {
+                    target: { value: 'my.poolname.eth' },
                 });
 
                 fireEvent.click(screen.getByText('COMPLETE'));
@@ -380,10 +366,8 @@ describe('Pool ENS step', () => {
                     <Component inFocus stepNumber={1} />,
                 );
 
-                act(() => {
-                    fireEvent.change(screen.getByLabelText('Pool ENS name'), {
-                        target: { value: 'my.poolname.eth' },
-                    });
+                fireEvent.change(screen.getByLabelText('Pool ENS name'), {
+                    target: { value: 'my.poolname.eth' },
                 });
 
                 const button = screen.getByText('COMPLETE');

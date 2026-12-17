@@ -241,13 +241,9 @@ describe('HireNode Step', () => {
                         .getAttribute('data-state'),
                 ).toBe('checked');
 
-                await act(() => {
-                    fireEvent.click(
-                        screen.getByText(
-                            'Allowing your pool to accept new stakes',
-                        ),
-                    );
-                });
+                fireEvent.click(
+                    screen.getByText('Allowing your pool to accept new stakes'),
+                );
 
                 // setting to have the transaction set
                 pool.transaction.acknowledged = false;
@@ -271,13 +267,9 @@ describe('HireNode Step', () => {
                     <HireNodeE inFocus stepNumber={1} />,
                 );
 
-                await act(() => {
-                    fireEvent.click(
-                        screen.getByText(
-                            'Allowing your pool to accept new stakes',
-                        ),
-                    );
-                });
+                fireEvent.click(
+                    screen.getByText('Allowing your pool to accept new stakes'),
+                );
 
                 // setting to fail the transaction
                 pool.transaction.acknowledged = false;
@@ -301,13 +293,9 @@ describe('HireNode Step', () => {
                     <HireNodeE inFocus stepNumber={1} />,
                 );
 
-                await act(() => {
-                    fireEvent.click(
-                        screen.getByText(
-                            'Allowing your pool to accept new stakes',
-                        ),
-                    );
-                });
+                fireEvent.click(
+                    screen.getByText('Allowing your pool to accept new stakes'),
+                );
 
                 // setting to have the transaction set
                 pool.transaction.acknowledged = false;
@@ -343,13 +331,9 @@ describe('HireNode Step', () => {
                         .hasAttribute('data-checked'),
                 ).toBe(false);
 
-                await act(() => {
-                    fireEvent.click(
-                        screen.getByText(
-                            'Allowing your pool to accept new stakes',
-                        ),
-                    );
-                });
+                fireEvent.click(
+                    screen.getByText('Allowing your pool to accept new stakes'),
+                );
 
                 await waitFor(() => expect(pool.unpause).toHaveBeenCalled());
 
@@ -375,13 +359,9 @@ describe('HireNode Step', () => {
                     <HireNodeE inFocus stepNumber={1} />,
                 );
 
-                await act(() => {
-                    fireEvent.click(
-                        screen.getByText(
-                            'Allowing your pool to accept new stakes',
-                        ),
-                    );
-                });
+                fireEvent.click(
+                    screen.getByText('Allowing your pool to accept new stakes'),
+                );
 
                 // setting to fail the transaction
                 pool.transaction.acknowledged = false;
@@ -409,13 +389,9 @@ describe('HireNode Step', () => {
                     <HireNodeE inFocus stepNumber={1} />,
                 );
 
-                await act(() => {
-                    fireEvent.click(
-                        screen.getByText(
-                            'Allowing your pool to accept new stakes',
-                        ),
-                    );
-                });
+                fireEvent.click(
+                    screen.getByText('Allowing your pool to accept new stakes'),
+                );
 
                 // setting to have the transaction set
                 pool.transaction.acknowledged = false;

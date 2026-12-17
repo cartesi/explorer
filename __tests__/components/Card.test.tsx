@@ -14,7 +14,6 @@ import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { Card } from '../../src/components/Card';
 import { withChakraTheme } from '../test-utilities';
-import { act } from 'react';
 
 const ECard = withChakraTheme(Card);
 
@@ -55,9 +54,7 @@ describe('Card component', () => {
 
         const icon = screen.getByRole('tooltip-icon');
 
-        act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(tooltip);
         expect(screen.getByText(tooltip)).toBeVisible();

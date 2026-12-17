@@ -9,13 +9,7 @@
 // WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 // PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-import {
-    act,
-    fireEvent,
-    getByText,
-    render,
-    screen,
-} from '@testing-library/react';
+import { fireEvent, getByText, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import useFlag from '../../../src/hooks/useFlag';
 import { PoolSetting } from '../../../src/components/stake/PoolSetting';
@@ -151,9 +145,7 @@ describe('PoolSetting', () => {
         const text = 'Total amount of tokens staked in this pool';
 
         const icon = screen.getByTestId('balance-icon');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();
@@ -164,9 +156,7 @@ describe('PoolSetting', () => {
         const text = 'Enter a registered ENS domain name';
 
         const icon = screen.getByTestId('pool-icon');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();
@@ -177,9 +167,7 @@ describe('PoolSetting', () => {
         const text = 'Open or close the pool for new stakes';
 
         const icon = screen.getByTestId('staking-icon');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();
@@ -191,9 +179,7 @@ describe('PoolSetting', () => {
             "If you don't want to keep the pool active, it can be disabled with our help";
 
         const icon = screen.getByTestId('quit-icon');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();
@@ -257,9 +243,7 @@ describe('PoolSetting', () => {
             const el = screen.getByTestId('posV2Alert');
             const button = getByText(el, 'Update');
 
-            act(() => {
-                fireEvent.click(button);
-            });
+            fireEvent.click(button);
 
             expect(stakingPool.update).toHaveBeenCalledTimes(1);
         });

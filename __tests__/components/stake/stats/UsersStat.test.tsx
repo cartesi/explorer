@@ -11,7 +11,6 @@
 
 import type { Route } from 'next';
 import { render, screen } from '@testing-library/react';
-import { act } from 'react';
 import userEvent from '@testing-library/user-event';
 import UsersStat, {
     UsersStatProps,
@@ -51,9 +50,7 @@ describe('Users Stat', () => {
         const text = 'Number of users who staked in this pool';
 
         const icon = screen.getByTestId('users-icon');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();

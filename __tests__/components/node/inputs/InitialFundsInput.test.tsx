@@ -9,7 +9,7 @@
 // WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 // PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-import { act, fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { InitialFundsInput } from '../../../../src/components/node/inputs/InitialFundsInput';
 import { useWallet } from '../../../../src/components/wallet/useWallet';
 import { useBalance } from '../../../../src/services/eth';
@@ -95,9 +95,7 @@ describe('InitialFundsInput component', () => {
         it('Should display message when funds set is smaller than established minimum (i.e. 0.001)', async () => {
             render(<Component min={0.001} />);
             const input = screen.getByLabelText('Initial Funds');
-            act(() => {
-                fireEvent.change(input, { target: { value: 0 } });
-            });
+            fireEvent.change(input, { target: { value: 0 } });
 
             expect(
                 await screen.findByText(
@@ -115,9 +113,7 @@ describe('InitialFundsInput component', () => {
 
             render(<Component min={0.001} />);
             const input = screen.getByLabelText('Initial Funds');
-            act(() => {
-                fireEvent.change(input, { target: { value: 0.5 } });
-            });
+            fireEvent.change(input, { target: { value: 0.5 } });
 
             expect(
                 await screen.findByText('Insufficient ETH balance'),
@@ -127,9 +123,7 @@ describe('InitialFundsInput component', () => {
         it(`Should display message when deposit set is bigger than user's ETH balance`, async () => {
             render(<Component />);
             const input = screen.getByLabelText('Initial Funds');
-            act(() => {
-                fireEvent.change(input, { target: { value: 2 } });
-            });
+            fireEvent.change(input, { target: { value: 2 } });
 
             expect(
                 await screen.findByText('Insufficient ETH balance'),
@@ -140,9 +134,7 @@ describe('InitialFundsInput component', () => {
             mockUseBalance.mockReturnValue(toBigNumber('10'));
             render(<Component />);
             const input = screen.getByLabelText('Initial Funds');
-            act(() => {
-                fireEvent.change(input, { target: { value: 5 } });
-            });
+            fireEvent.change(input, { target: { value: 5 } });
 
             expect(
                 await screen.findByText(
@@ -154,9 +146,7 @@ describe('InitialFundsInput component', () => {
         it('should display field required message on blur event and the field is empty', async () => {
             render(<Component />);
             const input = screen.getByLabelText('Initial Funds');
-            act(() => {
-                fireEvent.blur(input);
-            });
+            fireEvent.blur(input);
 
             expect(
                 await screen.findByText('This field is required.'),

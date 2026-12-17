@@ -9,8 +9,7 @@
 // WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 // PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-import { cleanup, renderHook, waitFor } from '@testing-library/react';
-import { act } from 'react';
+import { act, cleanup, renderHook, waitFor } from '@testing-library/react';
 import {
     encodeAbiParameters,
     encodeEventTopics,

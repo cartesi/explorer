@@ -1,7 +1,6 @@
 /* eslint-disable @typescript-eslint/ban-ts-comment */
 import { useBreakpointValue } from '@chakra-ui/react';
 import {
-    act,
     findByRole,
     findByText,
     fireEvent,
@@ -172,9 +171,7 @@ describe('SetAllowance Step', () => {
 
                 const input = screen.getByLabelText('Enter the allowance');
 
-                await act(() => {
-                    fireEvent.change(input, { target: { value: 0 } });
-                });
+                fireEvent.change(input, { target: { value: 0 } });
 
                 expect(
                     await screen.findByText(
@@ -188,10 +185,8 @@ describe('SetAllowance Step', () => {
 
                 const input = screen.getByLabelText('Enter the allowance');
 
-                await act(() => {
-                    // In theory that means the user left the field i.e. removed the focus
-                    fireEvent.blur(input);
-                });
+                // In theory that means the user left the field i.e. removed the focus
+                fireEvent.blur(input);
 
                 expect(
                     await screen.findByText('This field is required.'),
@@ -220,9 +215,7 @@ describe('SetAllowance Step', () => {
             ).toBeInTheDocument();
 
             // should call activate method from useWallet hook
-            await act(() => {
-                fireEvent.click(screen.getByText('Connect To Wallet'));
-            });
+            fireEvent.click(screen.getByText('Connect To Wallet'));
 
             expect(activate).toHaveBeenCalledTimes(1);
         });
@@ -280,9 +273,7 @@ describe('SetAllowance Step', () => {
             const input = screen.getByLabelText('Enter the allowance');
             const button = screen.getByText('RUN YOUR NODE');
 
-            await act(() => {
-                fireEvent.change(input, { target: { value: 10000 } });
-            });
+            fireEvent.change(input, { target: { value: 10000 } });
 
             await waitFor(() => {
                 expect(button.hasAttribute('disabled')).toBe(true);
@@ -304,9 +295,7 @@ describe('SetAllowance Step', () => {
             const input = screen.getByLabelText('Enter the allowance');
             const button = screen.getByText('RUN YOUR NODE');
 
-            await act(() => {
-                fireEvent.change(input, { target: { value: 10000 } });
-            });
+            fireEvent.change(input, { target: { value: 10000 } });
 
             await waitFor(() =>
                 expect(button.hasAttribute('disabled')).toBe(false),
@@ -331,17 +320,13 @@ describe('SetAllowance Step', () => {
             const input = screen.getByLabelText('Enter the allowance');
             const button = screen.getByText('RUN YOUR NODE');
 
-            await act(() => {
-                fireEvent.change(input, { target: { value: 10000 } });
-            });
+            fireEvent.change(input, { target: { value: 10000 } });
 
             await waitFor(() =>
                 expect(button.hasAttribute('disabled')).toBe(false),
             );
 
-            await act(() => {
-                fireEvent.click(button);
-            });
+            fireEvent.click(button);
 
             // Emulating hooks changing cartesi-token / transaction state.
             tokenMock.transaction.isOngoing = true;

@@ -23,7 +23,6 @@ import {
 import { AppRouterInstance } from 'next/dist/shared/lib/app-router-context.shared-runtime';
 import useFlag from '../../../src/hooks/useFlag';
 
-import { act } from 'react';
 import { UseWallet } from '../../../src/components/wallet/useWallet';
 import { NodeRunnersContainer } from '../../../src/containers/node-runners/NodeRunnerContainer';
 import { useUserNodes } from '../../../src/graphql/hooks/useNodes';
@@ -181,9 +180,7 @@ describe('NodeRunners container (Landing Page)', () => {
                 'private-node-creation-card-tooltip-icon',
             );
 
-            act(() => {
-                userEvent.hover(tooltipIcon);
-            });
+            await userEvent.setup().hover(tooltipIcon);
 
             expect(
                 await screen.findByText('Main responsibilities:'),
@@ -207,9 +204,7 @@ describe('NodeRunners container (Landing Page)', () => {
                 'pool-creation-card-tooltip-icon',
             );
 
-            act(() => {
-                userEvent.hover(tooltipIcon);
-            });
+            await userEvent.setup().hover(tooltipIcon);
 
             expect(
                 await screen.findByText('Main responsibilities:'),
@@ -467,9 +462,7 @@ describe('NodeRunners container (Landing Page)', () => {
 
                     const alert = screen.getByTestId('bannerPoolPoSV2');
 
-                    act(() => {
-                        fireEvent.click(getByRole(alert, 'close-button'));
-                    });
+                    fireEvent.click(getByRole(alert, 'close-button'));
 
                     expect(
                         screen.queryByText(useMessages('pos.v2')),
@@ -494,9 +487,7 @@ describe('NodeRunners container (Landing Page)', () => {
                         screen.getByText(useMessages('pos.v2')),
                     ).toBeInTheDocument();
 
-                    act(() => {
-                        fireEvent.click(screen.getByText("Don't show again"));
-                    });
+                    fireEvent.click(screen.getByText("Don't show again"));
 
                     expect(
                         screen.queryByText(useMessages('pos.v2')),
