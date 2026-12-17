@@ -13,13 +13,13 @@ This web application shows several informations about Cartesi Proof of Stake:
 This project pins its toolchain, and CI uses the same versions:
 
 - **Node.js 26.15.0** (Active LTS)
-- **pnpm 11.28.6**, declared in `packageManager`
+- **pnpm 12.29.0**, declared in `packageManager`
 
 Corepack is not distributed with Node.js 25 or newer, so install pnpm directly:
 
 ```
-$ npm install -g pnpm@11.28.6
-$ pnpm --version   # 11.28.6
+$ npm install -g pnpm@12.29.0
+$ pnpm --version   # 12.29.0
 ```
 
 ## Package management
@@ -46,6 +46,10 @@ The following supply-chain protections are enabled:
 
 `overrides` is used to pin transitive dependencies away from vulnerable or
 non-registry sources.
+
+pnpm 12 rejects a setting in `pnpm-workspace.yaml` that it does not recognize,
+so a misspelled policy key fails the install instead of being dropped in
+silence.
 
 ## Wallet connection and contracts
 
