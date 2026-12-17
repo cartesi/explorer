@@ -48,10 +48,17 @@ module.exports = {
     transform: {
         // Use babel-jest to transpile tests with the next/babel preset
         // https://jestjs.io/docs/configuration#transform-objectstring-pathtotransformer--pathtotransformer-object
+        // Outside Next's loader the preset falls back to the classic JSX
+        // runtime, so ask for the automatic one explicitly.
         '^.+\\.(js|jsx|mjs|ts|tsx)$': [
             'babel-jest',
             {
-                presets: ['next/babel'],
+                presets: [
+                    [
+                        'next/babel',
+                        { 'preset-react': { runtime: 'automatic' } },
+                    ],
+                ],
             },
         ],
     },
