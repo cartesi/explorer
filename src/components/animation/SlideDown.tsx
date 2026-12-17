@@ -31,10 +31,10 @@ export const SlideDown: FC<SlideDownProps> = memo(({ display, children }) => {
         <Component>
             {display && (
                 <motion.div
+                    style={{ overflow: 'hidden' }}
                     initial={{ height: 0 }}
                     animate={{ height: 'auto' }}
                     exit={{
-                        overflow: 'hidden',
                         height: 0,
                         transition: {
                             type: 'tween',
