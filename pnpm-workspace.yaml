@@ -15,24 +15,39 @@ minimumReleaseAgeExclude:
   - '@next/swc-win32-arm64-msvc@16.5.2'
   - '@next/swc-win32-x64-msvc@16.5.2'
 
-allowBuilds:
+permissions:
   # Reached via jest-haste-map (watch mode only). Its install script is a
   # node-gyp fallback; the prebuilt platform package is used instead.
-  '@parcel/watcher': false
-  bufferutil: true
-  core-js: true
-  core-js-pure: true
-  es5-ext: true
-  esbuild: true
-  fsevents: true
-  keccak: true
-  postinstall-postinstall: true
-  secp256k1: true
-  unrs-resolver: true
-  utf-8-validate: true
-  web3: true
-  web3-bzz: true
-  web3-shh: true
+  '@parcel/watcher':
+    build: false
+  bufferutil:
+    build: true
+  core-js:
+    build: true
+  core-js-pure:
+    build: true
+  es5-ext:
+    build: true
+  esbuild:
+    build: true
+  fsevents:
+    build: true
+  keccak:
+    build: true
+  postinstall-postinstall:
+    build: true
+  secp256k1:
+    build: true
+  unrs-resolver:
+    build: true
+  utf-8-validate:
+    build: true
+  web3:
+    build: true
+  web3-bzz:
+    build: true
+  web3-shh:
+    build: true
 
 overrides:
   'elliptic': '^6.6.1'

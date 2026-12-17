@@ -32,9 +32,10 @@ $ pnpm install --frozen-lockfile
 
 The following supply-chain protections are enabled:
 
-- `allowBuilds` — dependency install scripts are **denied unless explicitly
-  listed**. When a new dependency needs to run a build script, pnpm reports it
-  and the package has to be added here deliberately.
+- `permissions` — dependency install scripts are **denied unless the package is
+  listed with `build: true`**. When a new dependency needs to run a build
+  script, pnpm reports it and the package has to be added here deliberately;
+  `pnpm approve-builds` records its decisions here too.
 - `strictDepBuilds: true` — the install fails rather than silently skipping a
   dependency whose build script has not been reviewed.
 - `blockExoticSubdeps: true` — transitive dependencies may not be pulled from
