@@ -44,8 +44,16 @@ describe('Server utils', () => {
     });
 
     it('should return false when an address is not part of Cartesi ecosystem', async () => {
+        const infoSpy = jest
+            .spyOn(console, 'info')
+            .mockImplementation(() => undefined);
+
         const result = await isCartesiUser(address, mainnet);
         expect(result).toEqual(false);
+        expect(infoSpy).toHaveBeenCalledWith(
+            `IS_CARTESI_USER: ${address} is not an user on ${mainnet}`,
+        );
+        infoSpy.mockRestore();
     });
 
     it('should return true when an address is belongs to a pool-user', async () => {

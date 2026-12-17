@@ -174,13 +174,17 @@ describe('WalletDebugPanel', () => {
         expect(readSnapshot().probes.connectorChainId).toBe('8453');
     });
 
-    it('starts minimized when it was left that way', () => {
+    it('starts minimized when it was left that way', async () => {
         window.localStorage.setItem(WALLET_DEBUG_MINIMIZED_KEY, '1');
 
         render(<Panel />);
 
         expect(screen.getByTestId('wallet-debug-pill')).toBeInTheDocument();
         expect(screen.queryByRole('textbox')).not.toBeInTheDocument();
+
+        // The snapshot is still taken while minimized.
+        fireEvent.click(screen.getByTestId('wallet-debug-pill'));
+        await waitForProbes();
     });
 
     it('hides itself and forgets the flag', () => {

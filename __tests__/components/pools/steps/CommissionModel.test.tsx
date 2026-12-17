@@ -203,12 +203,10 @@ describe('CommissionModel step component', () => {
             it('should display message when flat rate value is lower than 0', async () => {
                 render(<Component inFocus stepNumber={1} />);
 
-                await act(() => {
-                    fireEvent.change(
-                        screen.getByLabelText('Flat-rate commission (%)'),
-                        { target: { value: -1 } },
-                    );
-                });
+                fireEvent.change(
+                    screen.getByLabelText('Flat-rate commission (%)'),
+                    { target: { value: -1 } },
+                );
 
                 expect(
                     await screen.findByText('Minimum value allowed is 0'),
@@ -218,12 +216,10 @@ describe('CommissionModel step component', () => {
             it('should display message when flat rate value is higher than 100', async () => {
                 render(<Component inFocus stepNumber={1} />);
 
-                await act(() => {
-                    fireEvent.change(
-                        screen.getByLabelText('Flat-rate commission (%)'),
-                        { target: { value: 101 } },
-                    );
-                });
+                fireEvent.change(
+                    screen.getByLabelText('Flat-rate commission (%)'),
+                    { target: { value: 101 } },
+                );
 
                 expect(
                     await screen.findByText('Maximum value allowed is 100'),
@@ -233,12 +229,10 @@ describe('CommissionModel step component', () => {
             it('should display a message when flat rate value has more than 2 decimal places', async () => {
                 render(<Component inFocus stepNumber={1} />);
 
-                await act(() => {
-                    fireEvent.change(
-                        screen.getByLabelText('Flat-rate commission (%)'),
-                        { target: { value: 0.001 } },
-                    );
-                });
+                fireEvent.change(
+                    screen.getByLabelText('Flat-rate commission (%)'),
+                    { target: { value: 0.001 } },
+                );
 
                 expect(
                     await screen.findByText(
@@ -250,11 +244,9 @@ describe('CommissionModel step component', () => {
             it('should display a message when the field is visited and left in blank', async () => {
                 render(<Component inFocus stepNumber={1} />);
 
-                await act(() => {
-                    fireEvent.blur(
-                        screen.getByLabelText('Flat-rate commission (%)'),
-                    );
-                });
+                fireEvent.blur(
+                    screen.getByLabelText('Flat-rate commission (%)'),
+                );
 
                 expect(
                     await screen.findByText('This field is required.'),
@@ -280,9 +272,7 @@ describe('CommissionModel step component', () => {
             expect(screen.getByText('Connect To Wallet')).toBeInTheDocument();
 
             // clicking the connect to wallet
-            act(() => {
-                fireEvent.click(screen.getByText('Connect To Wallet'));
-            });
+            fireEvent.click(screen.getByText('Connect To Wallet'));
 
             expect(activate).toHaveBeenCalledTimes(1);
         });
@@ -405,9 +395,7 @@ describe('CommissionModel step component', () => {
                     'Flat-rate commission (%)',
                 );
 
-                await act(() => {
-                    fireEvent.change(flatRateInput, { target: { value: 10 } });
-                });
+                fireEvent.change(flatRateInput, { target: { value: 10 } });
 
                 await waitFor(() =>
                     expect(
@@ -417,9 +405,7 @@ describe('CommissionModel step component', () => {
                     ).toBe(false),
                 );
 
-                await act(() => {
-                    fireEvent.change(flatRateInput, { target: { value: 101 } });
-                });
+                fireEvent.change(flatRateInput, { target: { value: 101 } });
 
                 await waitFor(() =>
                     expect(
@@ -434,12 +420,10 @@ describe('CommissionModel step component', () => {
                 const poolFactory = buildUseStakingPoolFactoryReturn();
                 mockUseStakingPoolFactory.mockReturnValue(poolFactory);
                 render(<Component inFocus stepNumber={1} />);
-                await act(() => {
-                    fireEvent.change(
-                        screen.getByLabelText('Flat-rate commission (%)'),
-                        { target: { value: 5.25 } },
-                    );
-                });
+                fireEvent.change(
+                    screen.getByLabelText('Flat-rate commission (%)'),
+                    { target: { value: 5.25 } },
+                );
 
                 const button = screen.getByText('CREATE POOL');
                 fireEvent.click(button);
@@ -459,12 +443,10 @@ describe('CommissionModel step component', () => {
                     <Component inFocus stepNumber={1} />,
                 );
 
-                await act(() => {
-                    fireEvent.change(
-                        screen.getByLabelText('Flat-rate commission (%)'),
-                        { target: { value: 5.25 } },
-                    );
-                });
+                fireEvent.change(
+                    screen.getByLabelText('Flat-rate commission (%)'),
+                    { target: { value: 5.25 } },
+                );
 
                 const button = screen.getByText('CREATE POOL');
                 fireEvent.click(button);
@@ -510,12 +492,10 @@ describe('CommissionModel step component', () => {
                 screen.getByText('CREATE POOL').hasAttribute('disabled'),
             ).toBe(true);
 
-            await act(() => {
-                fireEvent.change(
-                    screen.getByLabelText('Flat-rate commission (%)'),
-                    { target: { value: 5.25 } },
-                );
-            });
+            fireEvent.change(
+                screen.getByLabelText('Flat-rate commission (%)'),
+                { target: { value: 5.25 } },
+            );
 
             await waitFor(() =>
                 expect(

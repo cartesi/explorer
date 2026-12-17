@@ -9,8 +9,7 @@
 // WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 // PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-import { renderHook, waitFor } from '@testing-library/react';
-import { act } from 'react';
+import { act, renderHook, waitFor } from '@testing-library/react';
 import { formatUnits, parseUnits } from 'viem';
 import { useCartesiTokenContract } from '../../src/services/contracts';
 import { useCartesiToken } from '../../src/services/token';

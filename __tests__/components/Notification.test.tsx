@@ -10,7 +10,6 @@
 // PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { act } from 'react';
 import { Notification } from '../../src/components/Notification';
 import { withChakraTheme } from '../test-utilities';
 
@@ -47,9 +46,7 @@ describe('Notification component', () => {
 
         const closeButton = screen.getByRole('close-button');
 
-        act(() => {
-            fireEvent.click(closeButton);
-        });
+        fireEvent.click(closeButton);
 
         expect(screen.getByText('Title message')).toBeInTheDocument();
         expect(closeButton).toBeInTheDocument();

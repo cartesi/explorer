@@ -9,7 +9,7 @@
 // WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 // PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-import { act, render, screen } from '@testing-library/react';
+import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import PoolBalanceStat, {
     PoolBalanceStatProps,
@@ -36,9 +36,7 @@ describe('Pool Balance Stat', () => {
             'Amount of tokens available at the pool contract either for stake or withdraw';
 
         const icon = screen.getByTestId('balance-icon');
-        await act(() => {
-            userEvent.hover(icon);
-        });
+        await userEvent.setup().hover(icon);
 
         await screen.findByText(text);
         expect(screen.getByText(text)).toBeVisible();
