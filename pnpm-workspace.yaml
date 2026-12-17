@@ -3,6 +3,17 @@ blockExoticSubdeps: true
 minimumReleaseAge: 10080 # minutes = 7 days
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 43200 # minutes = 30 days
+minimumReleaseAgeExclude:
+  - next@16.5.2
+  - '@next/env@16.5.2'
+  - '@next/swc-darwin-arm64@16.5.2'
+  - '@next/swc-darwin-x64@16.5.2'
+  - '@next/swc-linux-arm64-gnu@16.5.2'
+  - '@next/swc-linux-arm64-musl@16.5.2'
+  - '@next/swc-linux-x64-gnu@16.5.2'
+  - '@next/swc-linux-x64-musl@16.5.2'
+  - '@next/swc-win32-arm64-msvc@16.5.2'
+  - '@next/swc-win32-x64-msvc@16.5.2'
 
 allowBuilds:
   # Reached via jest-haste-map (watch mode only). Its install script is a
