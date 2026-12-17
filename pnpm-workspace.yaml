@@ -16,6 +16,9 @@ minimumReleaseAgeExclude:
   - '@next/swc-win32-x64-msvc@16.5.2'
 
 permissions:
+  '@apollo/client':
+    # Its agent skill pre-approves npm, npx and node commands (allowed-tools).
+    skills: false
   # Reached via jest-haste-map (watch mode only). Its install script is a
   # node-gyp fallback; the prebuilt platform package is used instead.
   '@parcel/watcher':
@@ -48,6 +51,11 @@ permissions:
     build: true
   web3-shh:
     build: true
+
+skills:
+  dirs:
+    - .claude/skills # Claude Code
+    - .agents/skills # Codex
 
 overrides:
   'elliptic': '^6.6.1'

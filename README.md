@@ -52,6 +52,13 @@ pnpm 12 rejects a setting in `pnpm-workspace.yaml` that it does not recognize,
 so a misspelled policy key fails the install instead of being dropped in
 silence.
 
+pnpm links the agent skills of approved dependencies into `.claude/skills`
+(Claude Code) and `.agents/skills` (Codex), as set by `skills.dirs`. Only the
+skills listed under `permissions.<pkg>.skills` are linked; none are approved
+today, and the skill `@apollo/client` ships is denied (`skills: false`). The
+links point into `node_modules`, so every `pnpm install` recreates them and both
+directories are git-ignored.
+
 ## Wallet connection and contracts
 
 The wallet layer lives in `src/components/wallet/` and is the only place that
